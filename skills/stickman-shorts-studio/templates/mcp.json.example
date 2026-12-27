@@ -1,0 +1,25 @@
+{
+  "mcpServers": {
+    "blender": {
+      "type": "stdio",
+      "command": "C:\\Users\\<user>\\AppData\\Local\\Microsoft\\WinGet\\Packages\\astral-sh.uv_Microsoft.Winget.Source_8wekyb3d8bbwe\\uv.exe",
+      "args": [
+        "--directory",
+        "C:\\blender_mcp\\mcp",
+        "run",
+        "blender-mcp"
+      ]
+    },
+    "earshot": {
+      "type": "stdio",
+      "command": "C:\\Users\\<user>\\.local\\bin\\earshot.exe",
+      "args": [
+        "mcp"
+      ],
+      "env": {
+        "EARSHOT_THREADS": "3",
+        "PATH": "C:\\Users\\<user>\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-9.1-full_build\\bin;${PATH}"
+      }
+    }
+  }
+}

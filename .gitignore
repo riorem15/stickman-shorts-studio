@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+node_modules/
+out/
+whisper.cpp/
+*.blend
+*.blend1
+*.mp4
+*.wav
+.DS_Store
+Thumbs.db
+# cuplikan video milik orang lain: simpan lokal saja
+referensi/
