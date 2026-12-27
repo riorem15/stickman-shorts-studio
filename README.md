@@ -69,7 +69,8 @@ python skills/stickman-shorts-studio/scripts/new_project.py sumur --root "C:/pat
 ```
 
 ## Kredit & lisensi
-- Kode, dokumen, dan template di repo ini milik pemilik repo.
+- Kode, dokumen, template, dan gambar contoh di repo ini berlisensi [MIT](LICENSE): bebas dipakai, diubah, dan disebarkan, asalkan teks lisensi dan nama pemiliknya tetap disertakan.
+- Blender, Remotion, FFmpeg, dan tool lain punya lisensi sendiri. Remotion gratis untuk perorangan dan tim kecil; perusahaan perlu mengecek [syaratnya](https://www.remotion.dev/license).
 - Skill pihak ketiga **tidak disertakan**; `install.ps1` mengunduhnya dari sumber aslinya:
   - [Leonxlnx/earshot](https://github.com/Leonxlnx/earshot) (earshot, real-sound)
   - [Clipwing/skills](https://github.com/Clipwing/skills) (real-sfx)
